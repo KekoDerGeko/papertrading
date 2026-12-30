@@ -53,6 +53,7 @@ Simulation zu Lernzwecken. Keine Anlageberatung.
 | 2026-12-24 | 100,00 | 0 | Kein Trade (Heiligabend, Xetra geschlossen) |
 | 2026-12-28 | 100,00 | 0 | Kein Trade |
 | 2026-12-29 | 100,00 | 0 | Kein Trade |
+| 2026-12-30 | 100,00 | 0 | Kein Trade |
 ## Offene Positionen
 | ID | Eröffnet | Basiswert | Richtung | Instrument | Einsatz (€) | Einstieg (Kurs, Uhrzeit, Quelle) | Stopp | Ziel | KO-Schwelle | Ungültig wenn |
 |---|---|---|---|---|---|---|---|---|---|---|
@@ -111,6 +112,7 @@ Simulation zu Lernzwecken. Keine Anlageberatung.
 - 2026-12-25 (Fr): 1. Weihnachtstag, Börsenfeiertag: Xetra und US-Börsen geschlossen. Keine Idee, keine Recherche. Keine offenen Positionen.
 - 2026-12-28 (Mo): Heute kein Trade. Websuche (08:35 Uhr, 1 erweiterte Abfrage): Erwarteter DAX-Start ca. 26.344 (+0,1 % ggü. Schluss 23.12. 26.305,62), Tradegate-DAX 26.283 (07:40 Uhr), März-Future 26.615 (08:07 Uhr, Dow Jones) – Quellen weichen stark ab. US-Futures: Nasdaq 100 -0,8 %, S&P 500 -0,4 % (OpenAI-Wachstumsbericht, Trump/Chip-Exportgesetz). Termine: US-Warenhandel 14:30, Anleiheauktionen abends; sehr dünner Handel erwartet. Widersprüchliche Kurse, Tech-Unsicherheit, kein klarer Anlass. Keine offenen Positionen.
 - 2026-12-29 (Di): Heute kein Trade. Websuche (08:35 Uhr, 1 erweiterte Abfrage): DAX-März-Future 26.689 (+0,06 %, aktiencheck.de, ca. 06:57 Uhr), erwarteter Start ca. 26.450–26.480 (DAX-Schluss Mo 26.454,58); S&P-500-Future ca. unverändert (06:48 Uhr). Asien fester (Kospi +1,65 %, Nikkei +1,1 %), US-Tech/Chips belastet (US-Chipstreit, Kuba-Lage). Kein klarer Anlass, Richtung unklar, dünner Handel zwischen den Feiertagen. Keine offenen Positionen.
+- 2026-12-30 (Mi): Heute kein Trade. Websuche (08:35 Uhr, 1 erweiterte Abfrage): DAX-Schluss Di 26.493,64; dpa-AFX-Indikation ca. 26.550 (+0,2 %), März-Future 26.765 (06:54 Uhr) bzw. 26.780 (08:13 Uhr); US-Futures Dow +0,1 %, S&P 500 +0,2 %, Nasdaq 100 +0,4 % (ca. 06:45 Uhr). Xetra-Schluss heute schon 14:00 Uhr (Jahresschluss), Fed-Protokoll 20:00 Uhr, dünner Handel. Nur Indexwerte, kein Einzelwert-Anlass, Quellen weichen ab. Keine offenen Positionen.
 ## Wochenbilanzen
 - KW43 (20.–23.10.2026): 0 Trades, Trefferquote n/a (keine abgeschlossenen Trades). Kontostand nach Gebühren: 100,00 € (0,00 € Gebühren). Fehleranalyse: Alle vier Tage ohne Trade, weil die Websuche keine aktuellen Kurse (Vorbörse, Futures) und keine Tagestermine geliefert hat – das ist ein Datenproblem, kein Marktproblem. Vorsicht war regelkonform, aber das Experiment lernt so nichts. Nächste Woche: andere Kursquellen testen (z. B. direkte Börsenseiten per Abruf), sonst bleibt es bei „kein Trade“.
 - KW44 (26.–30.10.2026): 0 Trades, Trefferquote n/a. Kontostand nach Gebühren: 100,00 € (0,00 € Gebühren). Fehleranalyse: Wieder alle fünf Tage ohne Trade, weil die Websuche keine aktuellen Kurse lieferte. Die Verbesserung aus KW43 (andere Kursquellen testen) hat nichts gebracht: Direktabruf von Börsenseiten scheiterte am 26.10., Suchtreffer sind Wochen bis Monate alt. Das Experiment ist ohne eine Echtzeit-Kursquelle (z. B. erlaubte Domain im Netzwerk oder Kurs-API) nicht aussagekräftig.
